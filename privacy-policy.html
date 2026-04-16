@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StyleSpy – Privacy Policy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #0b0b0f;
+      --surface: #131318;
+      --surface2: #1c1c24;
+      --border: #2a2a38;
+      --accent: #c8f04a;
+      --text: #f0f0f5;
+      --text-dim: #9ca3af;
+      --font-display: 'Syne', sans-serif;
+      --font-mono: 'DM Mono', monospace;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font-mono);
+      font-size: 15px;
+      line-height: 1.8;
+      min-height: 100vh;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 20px 0;
+      background: linear-gradient(135deg, #131318 60%, #1a1428 100%);
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0 32px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+    }
+    .logo-icon {
+      width: 34px; height: 34px;
+      background: var(--accent);
+      border-radius: 9px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 17px;
+    }
+    .logo-text {
+      font-family: var(--font-display);
+      font-size: 20px; font-weight: 800;
+      color: var(--text); letter-spacing: -0.5px;
+    }
+    .logo-text span { color: var(--accent); }
+
+    main {
+      padding: 56px 0 80px;
+    }
+
+    .page-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-family: var(--font-display);
+      font-size: 40px;
+      font-weight: 800;
+      color: var(--text);
+      letter-spacing: -1px;
+      line-height: 1.1;
+      margin-bottom: 12px;
+    }
+
+    .last-updated {
+      font-size: 13px;
+      color: var(--text-dim);
+      margin-bottom: 48px;
+    }
+
+    .summary-box {
+      background: rgba(200, 240, 74, 0.07);
+      border: 1px solid rgba(200, 240, 74, 0.2);
+      border-radius: 12px;
+      padding: 24px 28px;
+      margin-bottom: 48px;
+    }
+    .summary-box .summary-title {
+      font-family: var(--font-display);
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 12px;
+    }
+    .summary-box p {
+      font-size: 14px;
+      color: var(--text-dim);
+      margin: 0;
+    }
+
+    section {
+      margin-bottom: 44px;
+    }
+
+    h2 {
+      font-family: var(--font-display);
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    p {
+      color: var(--text-dim);
+      margin-bottom: 14px;
+      font-size: 14px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin-bottom: 14px;
+    }
+    ul li {
+      color: var(--text-dim);
+      font-size: 14px;
+      padding: 6px 0 6px 20px;
+      position: relative;
+    }
+    ul li::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 14px;
+      width: 6px; height: 6px;
+      background: var(--accent);
+      border-radius: 50%;
+    }
+
+    .permission-grid {
+      display: grid;
+      gap: 12px;
+      margin-top: 16px;
+    }
+    .permission-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px 20px;
+    }
+    .permission-name {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+    .permission-desc {
+      font-size: 13px;
+      color: var(--text-dim);
+      margin: 0;
+    }
+
+    .contact-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px 28px;
+      margin-top: 16px;
+    }
+    .contact-box p { margin: 0; font-size: 14px; }
+    .contact-box a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .contact-box a:hover { text-decoration: underline; }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px 0;
+      text-align: center;
+    }
+    footer p {
+      font-size: 12px;
+      color: var(--text-dim);
+      margin: 0;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <a class="logo" href="#">
+        <div class="logo-icon">🔍</div>
+        <div class="logo-text">Style<span>Spy</span></div>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+
+      <div class="page-label">Legal</div>
+      <h1>Privacy Policy</h1>
+      <p class="last-updated">Last updated: April 16, 2026</p>
+
+      <div class="summary-box">
+        <div class="summary-title">Plain English Summary</div>
+        <p>StyleSpy does not collect, store, or transmit any personal data. All processing happens entirely on your device. We do not track you, we do not use analytics, and we do not share anything with third parties.</p>
+      </div>
+
+      <section>
+        <h2>1. Who We Are</h2>
+        <p>StyleSpy is a Chrome browser extension that inspects the colors and fonts used on any webpage. This privacy policy explains how the extension handles information while you use it.</p>
+      </section>
+
+      <section>
+        <h2>2. Data We Do Not Collect</h2>
+        <p>StyleSpy does <strong style="color:var(--text)">not</strong> collect, transmit, store, or share any of the following:</p>
+        <ul>
+          <li>Personal information of any kind</li>
+          <li>Browsing history or URLs you visit</li>
+          <li>The content of the pages you scan</li>
+          <li>Colors or fonts extracted from any website</li>
+          <li>Your IP address or location</li>
+          <li>Cookies or tracking identifiers</li>
+          <li>Any analytics or usage data</li>
+        </ul>
+        <p>There are no remote servers, no databases, and no data pipelines associated with this extension.</p>
+      </section>
+
+      <section>
+        <h2>3. How the Extension Works</h2>
+        <p>When you click "Scan Page", StyleSpy reads the computed CSS styles of the active tab entirely within your browser. The extracted colors and fonts are displayed in the popup interface and optionally copied to your clipboard. This data never leaves your device.</p>
+        <p>If you use the Export JSON or Export CSS Variables feature, the data is written directly to your clipboard. No network requests are made during this process.</p>
+      </section>
+
+      <section>
+        <h2>4. Permissions Explained</h2>
+        <p>StyleSpy requests the following Chrome permissions. Here is exactly why each one is needed:</p>
+        <div class="permission-grid">
+          <div class="permission-card">
+            <div class="permission-name">activeTab</div>
+            <p class="permission-desc">Allows the extension to interact with the tab you are currently viewing, but only when you explicitly click the extension icon. No background tab access is possible.</p>
+          </div>
+          <div class="permission-card">
+            <div class="permission-name">scripting</div>
+            <p class="permission-desc">Required to inject a small script into the active page so it can read computed CSS values from the live DOM. Without this, style extraction is not possible.</p>
+          </div>
+          <div class="permission-card">
+            <div class="permission-name">storage</div>
+            <p class="permission-desc">Used only to optionally persist the last scan result locally within your browser between popup sessions. All stored data stays on your device and is never transmitted anywhere.</p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>5. Third-Party Services</h2>
+        <p>The extension popup loads fonts from Google Fonts (fonts.googleapis.com) solely for rendering the extension's own user interface. This is a standard browser request and no personal data is attached to it beyond your IP address, which is handled under Google's own privacy policy.</p>
+        <p>The "Buy Me a Coffee" button, when clicked, opens buymeacoffee.com in a new browser tab. StyleSpy does not share any data with this service. Visiting that page is subject to Buy Me a Coffee's own privacy policy.</p>
+        <p>Font download links (Google Fonts, Adobe Fonts, Font Squirrel, DaFont) are standard hyperlinks. Clicking them opens the respective website in a new tab. StyleSpy does not transmit any data to these services.</p>
+      </section>
+
+      <section>
+        <h2>6. Children's Privacy</h2>
+        <p>StyleSpy does not collect any data from any users, including children. The extension is a developer and designer tool not directed at children under 13.</p>
+      </section>
+
+      <section>
+        <h2>7. Changes to This Policy</h2>
+        <p>If this privacy policy is updated, the revised version will be posted at this URL with a new "Last updated" date. Continued use of the extension after any changes constitutes acceptance of the updated policy.</p>
+      </section>
+
+      <section>
+        <h2>8. Contact</h2>
+        <p>If you have any questions about this privacy policy or the extension's data practices, you can reach us at:</p>
+        <div class="contact-box">
+          <p>Email: <a href="mailto:your@email.com">your@email.com</a></p>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>StyleSpy &mdash; Colors &amp; Fonts Inspector &mdash; Chrome Extension</p>
+    </div>
+  </footer>
+
+</body>
+</html>
